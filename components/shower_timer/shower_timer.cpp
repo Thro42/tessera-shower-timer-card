@@ -84,9 +84,11 @@ class ShowerTile : public tessera::Tile {
       }
       temperature = std::string(value) + (unit_ == "K" ? " K" : "°");
     }
-    const int gap = std::max(1, ui::px(3));
+//    const int gap = std::max(1, ui::px(3));
+    const int gap = std::max(1, ui::px(2));
     const int body = ui::line_height(Font::BODY);
-    const int row_height = std::max(body, std::min(height_ / 4, ui::line_height(Font::HEADLINE)));
+//    const int row_height = std::max(body, std::min(height_ / 4, ui::line_height(Font::HEADLINE)));
+    const int row_height = std::max(body, std::min(height_ / 4, ui::line_height(Font::BODY)));
     const int icon_size = ui::line_height(Font::ICON_SMALL);
     std::string title = entity_.empty() ? plugin_->text("choose_switch") : std::string(title_text_.c_str());
     int title_x = icon_size + gap;
